@@ -933,6 +933,7 @@ markers:
   - {type: line-break, offset: 2757, content: '', id: KR4d0467_WYG_005-11a08}
   - {type: substitution, offset: 2770, original: 郷, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19672}}
   - {type: punctuation, offset: 2771, content: (, id: KR4d0467_krp_005-bkkpn1}
+  - {type: voice, offset: 2771, length: 8, name: note, id: n1}
   - {type: substitution, offset: 2773, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
   - {type: punctuation, offset: 2775, content: /, id: KR4d0467_krp_005-bkkpn2}
   - {type: punctuation, offset: 2779, content: ), id: KR4d0467_krp_005-bkkpn3}
@@ -1072,4 +1073,4 @@ markers:
 
       ', id: KR4d0467_krp_005-bkkkrnewl215}
   back: []
-hash: sha256:16ccf29c493ba728053e5667fffdf3a68f9428501035b42eff9889cc58c99ac3
+hash: sha256:44c3111da8780c775d496b0f65309b810868cdb088cb314941b7eedabc3ee593
